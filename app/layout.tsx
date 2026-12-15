@@ -17,9 +17,20 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Neoage Quiz Engine & Monetization Studio',
-  description:
-    'White-label high-conversion quiz builder, live mobile/desktop player, and hybrid CPA/AdX monetization telemetry for Dinfacil & ClearCreditPath.',
+  title: 'Quiz Studio POC',
+  description: 'Private interactive preview.',
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: {
+      index: false,
+      follow: false,
+      noimageindex: true,
+      'max-snippet': 0,
+      'max-image-preview': 'none',
+    },
+  },
 };
 
 export default function RootLayout({
